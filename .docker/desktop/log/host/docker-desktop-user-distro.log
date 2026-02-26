@@ -1,0 +1,182 @@
+-------------------------------------------------------------------------------->8
+[2025-10-26T17:02:07.477745194Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/srith/.docker/contexts
+[2025-10-26T17:02:07.484314115Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/srith/.docker/contexts os.Symlink <HOME>/.docker/contexts -> /mnt/c/Users/srith/.docker/contexts
+-------------------------------------------------------------------------------->8
+[2025-10-26T17:02:07.731587411Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/srith/.aws, linkPath = <HOME>/.aws
+-------------------------------------------------------------------------------->8
+[2025-10-26T17:02:07.986403602Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/srith/.azure, linkPath = <HOME>/.azure
+-------------------------------------------------------------------------------->8
+[2025-10-26T17:02:08.245355089Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/srith/.docker/features.json, linkPath = ~/.docker/features.json
+-------------------------------------------------------------------------------->8
+[2025-10-26T17:02:08.454745728Z][docker-desktop-user-distro.version][W] failed to read component versions: open /opt/docker-desktop/componentsVersion.json: no such file or directory
+[2025-10-26T17:02:08.457426860Z][docker-desktop-user-distro] changed the mode of the socket /mnt/wsl/docker-desktop/shared-sockets/host-services/extension-manager.sock to 0660
+[2025-10-26T17:02:08.457461822Z][docker-desktop-user-distro] changed the mode of the socket /mnt/wsl/docker-desktop/shared-sockets/host-services/modules-manager.sock to 0660
+[2025-10-26T17:02:08.457475023Z][docker-desktop-user-distro] changed the mode of the socket /mnt/wsl/docker-desktop/shared-sockets/host-services/docker-desktop-build.sock to 0660
+[2025-10-26T17:02:08.457495342Z][docker-desktop-user-distro.ipc] d7417726-LinuxProxyCMD -> /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock BackendAPI
+[2025-10-26T17:02:08.462859435Z][docker-desktop-user-distro.apiproxy] Requested propagation is rprivate. Skipping mount-point propagation check for /var/run/docker.sock
+[2025-10-26T17:02:08.463527042Z][docker-desktop-user-distro.apiproxy] mounting /var/run/docker.sock to /mnt/wsl/docker-desktop-bind-mounts/Ubuntu/docker.sock
+[2025-10-26T17:02:08.465141475Z][docker-desktop-user-distro.ipc] cd6e6d1d-WSLIntegrationProxy -> /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock BackendCLI
+[2025-10-26T17:02:08.465285244Z][docker-desktop-user-distro.ipc] e23fe386-CrossDistroService -> /var/run/docker.sock WSL2DistroProxy
+[2025-10-26T17:02:08.467007535Z][docker-desktop-user-distro.ipc] run e6fca165-cross-distro for component Ubuntu on /mnt/wsl/docker-desktop/shared-sockets/guest-services/distro-services/ubuntu.sock
+[2025-10-26T17:02:08.467115820Z][docker-desktop-user-distro.ipc] starting 42e753c4-dockerCLISock for component WSLIntegrationProxy on /var/run/docker-cli.sock
+[2025-10-26T17:02:08.474980995Z][docker-desktop-user-distro] creating symlink for /usr/bin/docker-credential-desktop.exe
+[2025-10-26T17:02:08.475100233Z][docker-desktop-user-distro] cli tools directory /mnt/wsl/docker-desktop/cli-tools has contents
+[2025-10-26T17:02:08.475125531Z][docker-desktop-user-distro] populating cli tools from /mnt/wsl/docker-desktop/cli-tools
+[2025-10-26T17:02:08.475188387Z][docker-desktop-user-distro] creating symlink for /usr/bin/docker
+[2025-10-26T17:02:08.475244163Z][docker-desktop-user-distro] creating symlink for /usr/bin/hub-tool
+[2025-10-26T17:02:08.475299698Z][docker-desktop-user-distro] creating symlink for /usr/local/bin/cagent
+[2025-10-26T17:02:08.475335969Z][docker-desktop-user-distro] creating symlink for /usr/local/bin/kubectl
+[2025-10-26T17:02:08.475907574Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-ai
+[2025-10-26T17:02:08.476089058Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-buildx
+[2025-10-26T17:02:08.476292345Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-compose
+[2025-10-26T17:02:08.476489492Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-debug
+[2025-10-26T17:02:08.476672017Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-desktop
+[2025-10-26T17:02:08.476856030Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-extension
+[2025-10-26T17:02:08.477029434Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-init
+[2025-10-26T17:02:08.477326056Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-mcp
+[2025-10-26T17:02:08.477535087Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-model
+[2025-10-26T17:02:08.477733096Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-offload
+[2025-10-26T17:02:08.477908530Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-sbom
+[2025-10-26T17:02:08.478093888Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-scout
+[2025-10-26T17:02:08.479136495Z][docker-desktop-user-distro] creating symlink for /usr/share/bash-completion/completions/docker
+[2025-10-26T17:02:08.479992056Z][docker-desktop-user-distro] creating symlink for /usr/share/fish/vendor_completions.d/docker.fish
+[2025-10-26T17:02:08.480820049Z][docker-desktop-user-distro] creating symlink for /usr/share/zsh/vendor-completions/_docker
+[2025-10-26T17:02:08.481049069Z][docker-desktop-user-distro] cli tools successfully installed
+[2025-10-26T17:02:08.481102316Z][docker-desktop-user-distro] creating symlink for /usr/bin/docker-compose
+[2025-10-26T17:02:08.481305147Z][docker-desktop-user-distro] docker-desktop-user-distro proxy has started
+[2025-10-26T17:02:09.489819815Z][docker-desktop-user-distro.ipc] (817b8f56-0-1) e6fca165-cross-distro S<-C 5b958872-cross-distro-router GET /check
+[2025-10-26T17:02:09.490029046Z][docker-desktop-user-distro.ipc] (817b8f56-0-1-1) e23fe386-CrossDistroService C->S WSL2DistroProxy GET /docker-api-proxy/ping
+[2025-10-26T17:02:09.491130004Z][docker-desktop-user-distro.ipc] (7e2382ae-1) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/docker-api-proxy/ping","userAgent":"..."}
+[2025-10-26T17:02:09.492955694Z][docker-desktop-user-distro.ipc] (7e2382ae-1) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (1.945999ms): OK
+[2025-10-26T17:02:09.493037369Z][docker-desktop-user-distro.ipc] (7e2382ae-2) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/docker-api-proxy/ping","userAgent":"..."}
+[2025-10-26T17:02:09.495459891Z][docker-desktop-user-distro.ipc] (7e2382ae-2) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.452185ms): OK
+[2025-10-26T17:02:09.495751063Z][docker-desktop-user-distro.ipc] (817b8f56-0-1-1) e23fe386-CrossDistroService C<-S UnknownServer GET /docker-api-proxy/ping (5.71057ms): OK
+[2025-10-26T17:02:09.495842810Z][docker-desktop-user-distro.ipc] (817b8f56-0-1) e6fca165-cross-distro S->C 5b958872-cross-distro-router GET /check (6.029494ms): OK
+[2025-10-26T17:02:10.630049759Z][docker-desktop-user-distro.ipc] (7e2382ae-3) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-26T17:02:10.632418523Z][docker-desktop-user-distro.ipc] (7e2382ae-3) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (2.362326ms): OK
+[2025-10-26T17:02:10.633691555Z][docker-desktop-user-distro.ipc] (7e2382ae-4) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-26T17:02:10.636504441Z][docker-desktop-user-distro.ipc] (7e2382ae-4) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.820764ms): OK
+[2025-10-27T06:10:46.110905922Z][docker-desktop-user-distro.ipc] (7e2382ae-5) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:10:46.115825428Z][docker-desktop-user-distro.ipc] (7e2382ae-5) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (6.239377ms): OK
+[2025-10-27T06:10:46.117139505Z][docker-desktop-user-distro.ipc] (7e2382ae-6) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:10:46.118411515Z][docker-desktop-user-distro.ipc] (7e2382ae-6) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.32829ms): OK
+[2025-10-27T06:10:46.118535044Z][docker-desktop-user-distro.ipc] (7e2382ae-7) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/v1.51/images/json","userAgent":"..."}
+[2025-10-27T06:10:46.119530729Z][docker-desktop-user-distro.ipc] (7e2382ae-7) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (1.007042ms): OK
+[2025-10-27T06:10:46.180396686Z][docker-desktop-user-distro.ipc] (7e2382ae-8) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/v1.51/images/json","userAgent":"..."}
+[2025-10-27T06:10:46.181930042Z][docker-desktop-user-distro.ipc] (7e2382ae-8) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.549781ms): OK
+[2025-10-27T06:11:19.409487557Z][docker-desktop-user-distro.ipc] (7e2382ae-9) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:11:19.411218272Z][docker-desktop-user-distro.ipc] (7e2382ae-9) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (1.761102ms): OK
+[2025-10-27T06:11:19.412039431Z][docker-desktop-user-distro.ipc] (7e2382ae-10) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:11:19.413656313Z][docker-desktop-user-distro.ipc] (7e2382ae-10) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.642558ms): OK
+[2025-10-27T06:11:19.413856141Z][docker-desktop-user-distro.ipc] (7e2382ae-11) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/v1.51/volumes","userAgent":"..."}
+[2025-10-27T06:11:19.415378106Z][docker-desktop-user-distro.ipc] (7e2382ae-11) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (1.536425ms): OK
+[2025-10-27T06:11:19.417587880Z][docker-desktop-user-distro.ipc] (7e2382ae-12) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/v1.51/volumes","userAgent":"..."}
+[2025-10-27T06:11:19.418892778Z][docker-desktop-user-distro.ipc] (7e2382ae-12) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.317428ms): OK
+[2025-10-27T06:13:19.952205609Z][docker-desktop-user-distro.ipc] (7e2382ae-13) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:13:19.955631234Z][docker-desktop-user-distro.ipc] (7e2382ae-13) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.482053ms): OK
+[2025-10-27T06:13:19.957430999Z][docker-desktop-user-distro.ipc] (7e2382ae-14) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:13:19.960953011Z][docker-desktop-user-distro.ipc] (7e2382ae-14) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (3.54346ms): OK
+[2025-10-27T06:13:19.961561137Z][docker-desktop-user-distro.ipc] (7e2382ae-15) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:13:19.965742818Z][docker-desktop-user-distro.ipc] (7e2382ae-15) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (4.228464ms): OK
+[2025-10-27T06:13:20.004702924Z][docker-desktop-user-distro.ipc] (7e2382ae-16) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:13:20.007391491Z][docker-desktop-user-distro.ipc] (7e2382ae-16) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.713944ms): OK
+[2025-10-27T06:13:50.969901944Z][docker-desktop-user-distro.ipc] (7e2382ae-17) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:13:50.972844002Z][docker-desktop-user-distro.ipc] (7e2382ae-17) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.302441ms): OK
+[2025-10-27T06:13:50.974345088Z][docker-desktop-user-distro.ipc] (7e2382ae-18) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:13:50.976898934Z][docker-desktop-user-distro.ipc] (7e2382ae-18) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.585761ms): OK
+[2025-10-27T06:13:50.981024217Z][docker-desktop-user-distro.apiproxy] usage ContainerStartCliLinux-from-wsl + 1
+[2025-10-27T06:13:50.981148369Z][docker-desktop-user-distro.ipc] (7e2382ae-20) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"POST","urlPath":"/v1.51/containers/3aa87e581c0b/start","userAgent":"..."}
+[2025-10-27T06:13:50.983486112Z][docker-desktop-user-distro.ipc] (7e2382ae-20) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (2.367539ms): OK
+[2025-10-27T06:13:51.002236486Z][docker-desktop-user-distro.apiproxy] usage ExposePortCountCliLinux-from-wsl + 1
+[2025-10-27T06:13:51.004608139Z][docker-desktop-user-distro.ports] exposer.Approve(3aa87e581c0bf2b50e7c061bcbe4fb44049bb5230d8e35932dba66e977f8ec27, /testcontainer, [])
+[2025-10-27T06:13:51.006979710Z][docker-desktop-user-distro.ports] exposer.Add(3aa87e581c0bf2b50e7c061bcbe4fb44049bb5230d8e35932dba66e977f8ec27, /testcontainer, [])
+[2025-10-27T06:13:51.007052525Z][docker-desktop-user-distro.ports] exposer.Remove(3aa87e581c0bf2b50e7c061bcbe4fb44049bb5230d8e35932dba66e977f8ec27)
+[2025-10-27T06:13:51.359415881Z][docker-desktop-user-distro.ipc] (7e2382ae-22) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"POST","urlPath":"/v1.51/containers/3aa87e581c0b/start","userAgent":"..."}
+[2025-10-27T06:13:51.362419659Z][docker-desktop-user-distro.ipc] (7e2382ae-22) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.932811ms): OK
+[2025-10-27T06:13:54.112604188Z][docker-desktop-user-distro.ipc] (7e2382ae-23) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:13:54.116598453Z][docker-desktop-user-distro.ipc] (7e2382ae-23) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (4.024416ms): OK
+[2025-10-27T06:13:54.118378475Z][docker-desktop-user-distro.ipc] (7e2382ae-24) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:13:54.121115478Z][docker-desktop-user-distro.ipc] (7e2382ae-24) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.771175ms): OK
+[2025-10-27T06:13:54.121354897Z][docker-desktop-user-distro.ipc] (7e2382ae-25) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:13:54.124414910Z][docker-desktop-user-distro.ipc] (7e2382ae-25) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.102916ms): OK
+[2025-10-27T06:13:54.160606404Z][docker-desktop-user-distro.ipc] (7e2382ae-26) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:13:54.162683562Z][docker-desktop-user-distro.ipc] (7e2382ae-26) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.105755ms): OK
+[2025-10-27T06:14:16.731607449Z][docker-desktop-user-distro.ipc] (7e2382ae-27) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:14:16.735647305Z][docker-desktop-user-distro.ipc] (7e2382ae-27) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (4.073908ms): OK
+[2025-10-27T06:14:16.737368421Z][docker-desktop-user-distro.ipc] (7e2382ae-28) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:14:16.740541710Z][docker-desktop-user-distro.ipc] (7e2382ae-28) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (3.27098ms): OK
+[2025-10-27T06:14:16.740855165Z][docker-desktop-user-distro.ipc] (7e2382ae-29) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:14:16.744598508Z][docker-desktop-user-distro.ipc] (7e2382ae-29) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.866405ms): OK
+[2025-10-27T06:14:16.778669578Z][docker-desktop-user-distro.ipc] (7e2382ae-30) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:14:16.783884309Z][docker-desktop-user-distro.ipc] (7e2382ae-30) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (5.250056ms): OK
+[2025-10-27T06:16:55.404711356Z][docker-desktop-user-distro.ipc] (7e2382ae-31) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:16:55.407941004Z][docker-desktop-user-distro.ipc] (7e2382ae-31) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.600042ms): OK
+[2025-10-27T06:16:55.409738619Z][docker-desktop-user-distro.ipc] (7e2382ae-32) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:16:55.411693671Z][docker-desktop-user-distro.ipc] (7e2382ae-32) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.09327ms): OK
+[2025-10-27T06:16:55.426042243Z][docker-desktop-user-distro.apiproxy] usage ContainerStopCliLinux-from-wsl + 1
+[2025-10-27T06:16:55.426147771Z][docker-desktop-user-distro.ipc] (7e2382ae-34) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"POST","urlPath":"/v1.51/containers/3aa87e581c0b/stop","userAgent":"..."}
+[2025-10-27T06:16:55.428740837Z][docker-desktop-user-distro.ipc] (7e2382ae-34) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (2.621729ms): OK
+[2025-10-27T06:16:55.726428094Z][docker-desktop-user-distro.ipc] (7e2382ae-35) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"POST","urlPath":"/v1.51/containers/3aa87e581c0b/stop","userAgent":"..."}
+[2025-10-27T06:16:55.728667811Z][docker-desktop-user-distro.ipc] (7e2382ae-35) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.272097ms): OK
+[2025-10-27T06:16:57.723807984Z][docker-desktop-user-distro.ipc] (7e2382ae-36) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:16:57.728137720Z][docker-desktop-user-distro.ipc] (7e2382ae-36) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (4.355381ms): OK
+[2025-10-27T06:16:57.729629073Z][docker-desktop-user-distro.ipc] (7e2382ae-37) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:16:57.732325293Z][docker-desktop-user-distro.ipc] (7e2382ae-37) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.697498ms): OK
+[2025-10-27T06:16:57.732645235Z][docker-desktop-user-distro.ipc] (7e2382ae-38) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:16:57.735529651Z][docker-desktop-user-distro.ipc] (7e2382ae-38) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (2.919103ms): OK
+[2025-10-27T06:16:57.766452390Z][docker-desktop-user-distro.ipc] (7e2382ae-39) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:16:57.767974778Z][docker-desktop-user-distro.ipc] (7e2382ae-39) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.549747ms): OK
+[2025-10-27T06:18:11.601051387Z][docker-desktop-user-distro.ipc] (7e2382ae-40) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:18:11.604599618Z][docker-desktop-user-distro.ipc] (7e2382ae-40) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.645233ms): OK
+[2025-10-27T06:18:11.606441839Z][docker-desktop-user-distro.ipc] (7e2382ae-41) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:18:11.609294236Z][docker-desktop-user-distro.ipc] (7e2382ae-41) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.913243ms): OK
+[2025-10-27T06:18:11.613206850Z][docker-desktop-user-distro.apiproxy] usage ContainerCreateCliLinux-from-wsl + 1
+[2025-10-27T06:18:11.613356842Z][docker-desktop-user-distro.ipc] (7e2382ae-43) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"POST","urlPath":"/v1.51/containers/create","urlRawQuery":"name=cont1","userAgent":"..."}
+[2025-10-27T06:18:11.616590952Z][docker-desktop-user-distro.ipc] (7e2382ae-43) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.248286ms): OK
+[2025-10-27T06:18:11.691355993Z][docker-desktop-user-distro.ipc] (7e2382ae-45) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"POST","urlPath":"/v1.51/containers/create","urlRawQuery":"name=cont1","userAgent":"..."}
+[2025-10-27T06:18:11.694835256Z][docker-desktop-user-distro.ipc] (7e2382ae-45) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.454798ms): OK
+[2025-10-27T06:18:11.700282841Z][docker-desktop-user-distro.ipc] (7e2382ae-46) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"POST","urlPath":"/v1.51/containers/8273dc85a3f7a3c5cf90ea208a1f14ad6dc3181a7e19f255c1384592f031b3a7/wait","urlRawQuery":"condition=next-exit","userAgent":"..."}
+[2025-10-27T06:18:11.702055002Z][docker-desktop-user-distro.ipc] (7e2382ae-46) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (1.82969ms): OK
+[2025-10-27T06:18:11.706652624Z][docker-desktop-user-distro.apiproxy] usage ContainerStartCliLinux-from-wsl + 1
+[2025-10-27T06:18:11.706797108Z][docker-desktop-user-distro.ipc] (7e2382ae-48) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"POST","urlPath":"/v1.51/containers/8273dc85a3f7a3c5cf90ea208a1f14ad6dc3181a7e19f255c1384592f031b3a7/start","userAgent":"..."}
+[2025-10-27T06:18:11.708690045Z][docker-desktop-user-distro.ipc] (7e2382ae-48) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (1.92855ms): OK
+[2025-10-27T06:18:11.712855440Z][docker-desktop-user-distro.apiproxy] usage ExposePortCountCliLinux-from-wsl + 1
+[2025-10-27T06:18:11.713015638Z][docker-desktop-user-distro.ports] exposer.Approve(8273dc85a3f7a3c5cf90ea208a1f14ad6dc3181a7e19f255c1384592f031b3a7, /cont1, [TCP 0.0.0.0:80])
+[2025-10-27T06:18:11.715430638Z][docker-desktop-user-distro.ports] exposer.Add(8273dc85a3f7a3c5cf90ea208a1f14ad6dc3181a7e19f255c1384592f031b3a7, /cont1, [TCP 0.0.0.0:80 -> 127.0.0.1:0])
+[2025-10-27T06:18:11.722889483Z][docker-desktop-user-distro.ports] exposer.Remove(8273dc85a3f7a3c5cf90ea208a1f14ad6dc3181a7e19f255c1384592f031b3a7)
+[2025-10-27T06:18:11.956186045Z][docker-desktop-user-distro.ipc] (7e2382ae-50) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"POST","urlPath":"/v1.51/containers/8273dc85a3f7a3c5cf90ea208a1f14ad6dc3181a7e19f255c1384592f031b3a7/start","userAgent":"..."}
+[2025-10-27T06:18:11.957910926Z][docker-desktop-user-distro.ipc] (7e2382ae-50) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.776825ms): OK
+[2025-10-27T06:18:11.958025504Z][docker-desktop-user-distro.ipc] (7e2382ae-51) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"POST","urlPath":"/v1.51/containers/8273dc85a3f7a3c5cf90ea208a1f14ad6dc3181a7e19f255c1384592f031b3a7/wait","urlRawQuery":"condition=next-exit","userAgent":"..."}
+[2025-10-27T06:18:11.959358292Z][docker-desktop-user-distro.ipc] (7e2382ae-51) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.361034ms): OK
+[2025-10-27T06:18:16.073187929Z][docker-desktop-user-distro.ipc] (7e2382ae-52) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:18:16.076017927Z][docker-desktop-user-distro.ipc] (7e2382ae-52) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (2.903773ms): OK
+[2025-10-27T06:18:16.077553508Z][docker-desktop-user-distro.ipc] (7e2382ae-53) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:18:16.080380187Z][docker-desktop-user-distro.ipc] (7e2382ae-53) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.926682ms): OK
+[2025-10-27T06:18:16.080571836Z][docker-desktop-user-distro.ipc] (7e2382ae-54) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:18:16.083942263Z][docker-desktop-user-distro.ipc] (7e2382ae-54) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.40449ms): OK
+[2025-10-27T06:18:16.130697008Z][docker-desktop-user-distro.ipc] (7e2382ae-55) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:18:16.133041810Z][docker-desktop-user-distro.ipc] (7e2382ae-55) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.380212ms): OK
+[2025-10-27T06:19:37.740301102Z][docker-desktop-user-distro.ipc] (7e2382ae-56) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:19:37.743631023Z][docker-desktop-user-distro.ipc] (7e2382ae-56) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.426207ms): OK
+[2025-10-27T06:19:37.744915204Z][docker-desktop-user-distro.ipc] (7e2382ae-57) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:19:37.749513250Z][docker-desktop-user-distro.ipc] (7e2382ae-57) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (4.621484ms): OK
+[2025-10-27T06:19:42.737293068Z][docker-desktop-user-distro.ipc] (7e2382ae-58) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:19:42.739273937Z][docker-desktop-user-distro.ipc] (7e2382ae-58) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (2.021746ms): OK
+[2025-10-27T06:19:42.740357983Z][docker-desktop-user-distro.ipc] (7e2382ae-59) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:19:42.742343296Z][docker-desktop-user-distro.ipc] (7e2382ae-59) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (2.008903ms): OK
+[2025-10-27T06:20:04.000932657Z][docker-desktop-user-distro.ipc] (7e2382ae-60) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:20:04.005009852Z][docker-desktop-user-distro.ipc] (7e2382ae-60) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (4.178205ms): OK
+[2025-10-27T06:20:04.009009361Z][docker-desktop-user-distro.ipc] (7e2382ae-61) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:20:04.012939930Z][docker-desktop-user-distro.ipc] (7e2382ae-61) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (3.959708ms): OK
+[2025-10-27T06:20:04.013214586Z][docker-desktop-user-distro.ipc] (7e2382ae-62) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/v1.51/containers/json","userAgent":"..."}
+[2025-10-27T06:20:04.016498803Z][docker-desktop-user-distro.ipc] (7e2382ae-62) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (3.316534ms): OK
+[2025-10-27T06:20:04.035285433Z][docker-desktop-user-distro.ipc] (7e2382ae-63) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/v1.51/containers/json","userAgent":"..."}
+[2025-10-27T06:20:04.036800521Z][docker-desktop-user-distro.ipc] (7e2382ae-63) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.631081ms): OK
+[2025-10-27T06:20:12.673383454Z][docker-desktop-user-distro.ipc] (7e2382ae-64) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:20:12.675213559Z][docker-desktop-user-distro.ipc] (7e2382ae-64) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (2.125587ms): OK
+[2025-10-27T06:20:12.676297722Z][docker-desktop-user-distro.ipc] (7e2382ae-65) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-10-27T06:20:12.677996216Z][docker-desktop-user-distro.ipc] (7e2382ae-65) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.752667ms): OK
+[2025-10-27T06:20:12.678140517Z][docker-desktop-user-distro.ipc] (7e2382ae-66) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:20:12.679776812Z][docker-desktop-user-distro.ipc] (7e2382ae-66) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-start (1.668645ms): OK
+[2025-10-27T06:20:12.716700973Z][docker-desktop-user-distro.ipc] (7e2382ae-67) d7417726-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/v1.51/containers/json","urlRawQuery":"all=1","userAgent":"..."}
+[2025-10-27T06:20:12.718350301Z][docker-desktop-user-distro.ipc] (7e2382ae-67) d7417726-LinuxProxyCMD C<-S 02710891-BackendAPI POST /idle/api-call-stop (1.67562ms): OK

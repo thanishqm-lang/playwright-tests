@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------->8
+[2025-10-26T17:02:09.867589222Z][docker-desktop.ipc] 3227dc2b-docker-desktop-cli -> <HOME>/.docker/desktop/backend.sock BackendAPI
+[2025-10-26T17:02:09.867833714Z][docker-desktop.ipc] e0d5a704-docker-desktop-cli -> <HOME>/.docker/desktop/docker-api-proxy-control.sock proxyControl
+-------------------------------------------------------------------------------->8
+[2025-10-27T06:19:37.050160439Z][docker-desktop.ipc] 439eb3f8-docker-desktop-cli -> <HOME>/.docker/desktop/backend.sock BackendAPI
+[2025-10-27T06:19:37.050850443Z][docker-desktop.ipc] 3b0e0384-docker-desktop-cli -> <HOME>/.docker/desktop/docker-api-proxy-control.sock proxyControl
+-------------------------------------------------------------------------------->8
+[2025-10-27T06:19:42.632775626Z][docker-desktop.ipc] 83128c29-docker-desktop-cli -> <HOME>/.docker/desktop/backend.sock BackendAPI
+[2025-10-27T06:19:42.640478158Z][docker-desktop.ipc] 5e4c9d38-docker-desktop-cli -> <HOME>/.docker/desktop/docker-api-proxy-control.sock proxyControl
